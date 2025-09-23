@@ -1,0 +1,59 @@
+[
+    {
+        "conversations": [
+            {
+                "value": "You are an intelligent autonomous aerial vehicle (UAV) equipped for real-world navigation and visual target localization.",
+                "from": "system"
+            },
+            {
+                "value": "[Mission Objective]  \nYour mission is to locate a specific target described via natural language instructions.\n\n[Details of the Target]  \nThe building that is on the Leslie Road by itself. It looks like a ruin. There are a black and blue car parked closed to it.\n\n[Environmental Perception]  \n- The UAV's current position is indicated by the starting point of an arrow in the image, with its orientation represented by the arrow's direction.  \n- The yellow box outlines the UAV's current field of view, centered at pixel coordinates: cur_pose = [1350, 1933].  \n- Street-related landmark regions are visually marked using red masks.\n\n[Operational Guidance]  \n- The target is always positioned near a red-masked street landmark.  \n- Use both the instruction and the visual scene to identify the most relevant red-masked landmark region.  \n- Reason about the likely relative position of the target with respect to that landmark.\n\n[Output Format Specification]  \n- Present your reasoning within `<think>` and `</think>` tags.  \n  For example, your reasoning may include the following elements:  \n  - A semantic interpretation of the instruction.  \n  - Identification of the correct landmark region.  \n  - The bounding box of that region in the format:  \n    `{\"landmark_bbox\": [x1, y1, x2, y2]}`  \n\n- Then provide your final answer within `<answer>` and `</answer>` tags as:  \n  `{\"target_location\": [x, y]}`\n    \n    \n<image>",
+                "from": "user"
+            },
+            {
+                "value": "<think>\nThe target is described as a building on Leslie Road that looks like a ruin and has a black and blue car parked nearby. The red-masked landmark region near Leslie Road is the most relevant as it aligns with the instruction. The target is likely positioned near the red-masked street landmark, as it is the only landmark mentioned in the instruction.\n\nThe bounding box for the red-masked landmark region near Leslie Road is:\n```json\n{\"landmark_bbox\": [3500, 3200, 3864, 3920]}\n```\n\nThe target is likely located near the red-masked landmark region, as it is the only landmark mentioned in the instruction.\n</think>\n<answer>\n```json\n{\"target_location\": [3840, 3496]}\n``` \n</answer>",
+                "from": "assistant"
+            }
+        ],
+        "image": [
+            "dataset/sftdatabbox/birmingham_block_1_20250508154409962623/map_0_20250508154410520330.jpg"
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "value": "You are an intelligent autonomous aerial vehicle (UAV) equipped for real-world navigation and visual target localization.",
+                "from": "system"
+            },
+            {
+                "value": "[Mission Objective]  \nYour mission is to locate a specific target described via natural language instructions.\n\n[Details of the Target]  \nThe white building on Leslie Road with a driveway that has yellow crisscross painted on it.\n\n[Environmental Perception]  \n- The UAV's current position is indicated by the starting point of an arrow in the image, with its orientation represented by the arrow's direction.  \n- The yellow box outlines the UAV's current field of view, centered at pixel coordinates: cur_pose = [879, 1041].  \n- Street-related landmark regions are visually marked using red masks.\n\n[Operational Guidance]  \n- The target is always positioned near a red-masked street landmark.  \n- Use both the instruction and the visual scene to identify the most relevant red-masked landmark region.  \n- Reason about the likely relative position of the target with respect to that landmark.\n\n[Output Format Specification]  \n- Present your reasoning within `<think>` and `</think>` tags.  \n  For example, your reasoning may include the following elements:  \n  - A semantic interpretation of the instruction.  \n  - Identification of the correct landmark region.  \n  - The bounding box of that region in the format:  \n    `{\"landmark_bbox\": [x1, y1, x2, y2]}`  \n\n- Then provide your final answer within `<answer>` and `</answer>` tags as:  \n  `{\"target_location\": [x, y]}`\n    \n    \n<image>",
+                "from": "user"
+            },
+            {
+                "value": "<think>\nThe target is a white building on Leslie Road with a driveway that has yellow crisscross painted on it. The instruction specifies that the target is near a red-masked street landmark. The red-masked landmark region is located on the right side of the image, near the edge of the image. The target is likely to be on the road or near the edge of the red-masked region, as it is described as being on Leslie Road.\n\nThe bounding box for the red-masked landmark region is:\n```json\n{\"landmark_bbox\": [3500, 3200, 3864, 3920]}\n```\n\nThe target is likely to be near the edge of this red-masked region, as it is described as being on Leslie Road.\n</think>\n<answer>\n```json\n{\"target_location\": [3840, 3496]}\n``` \n</answer>",
+                "from": "assistant"
+            }
+        ],
+        "image": [
+            "dataset/sftdatabbox/birmingham_block_1_20250508154431092456/map_0_20250508154431656775.jpg"
+        ]
+    },
+    {
+        "conversations": [
+            {
+                "value": "You are an intelligent autonomous aerial vehicle (UAV) equipped for real-world navigation and visual target localization.",
+                "from": "system"
+            },
+            {
+                "value": "[Mission Objective]  \nYour mission is to locate a specific target described via natural language instructions.\n\n[Details of the Target]  \nThe large gray, white, and reddish gray building off of Celine Grove.\n\n[Environmental Perception]  \n- The UAV's current position is indicated by the starting point of an arrow in the image, with its orientation represented by the arrow's direction.  \n- The yellow box outlines the UAV's current field of view, centered at pixel coordinates: cur_pose = [456, 3525].  \n- Street-related landmark regions are visually marked using red masks.\n\n[Operational Guidance]  \n- The target is always positioned near a red-masked street landmark.  \n- Use both the instruction and the visual scene to identify the most relevant red-masked landmark region.  \n- Reason about the likely relative position of the target with respect to that landmark.\n\n[Output Format Specification]  \n- Present your reasoning within `<think>` and `</think>` tags.  \n  For example, your reasoning may include the following elements:  \n  - A semantic interpretation of the instruction.  \n  - Identification of the correct landmark region.  \n  - The bounding box of that region in the format:  \n    `{\"landmark_bbox\": [x1, y1, x2, y2]}`  \n\n- Then provide your final answer within `<answer>` and `</answer>` tags as:  \n  `{\"target_location\": [x, y]}`\n    \n    \n<image>",
+                "from": "user"
+            },
+            {
+                "value": "<think>\nThe target is described as a large gray, white, and reddish gray building off of Celine Grove. The red mask indicates the street landmark near Celine Grove. The target is likely to be located near this red-masked landmark, as it is the only one mentioned in the instruction.\n\nThe bounding box for the red-masked landmark near Celine Grove is:\n```json\n{\"landmark_bbox\": [3600, 2750, 3864, 2916]}\n```\n\nThe target is likely to be located near this red-masked landmark, as it is the only one mentioned in the instruction.\n</think>\n<answer>\n```json\n{\"target_location\": [3756, 2626]}\n``` \n</answer>",
+                "from": "assistant"
+            }
+        ],
+        "image": [
+            "dataset/sftdatabbox/birmingham_block_1_20250508154656037705/map_0_20250508154656573923.jpg"
+        ]
+    }
+]
