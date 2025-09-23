@@ -25,6 +25,7 @@ This project depends on multiple models and tool libraries. It is recommended to
 * Download data to `./dataset/`
 
 ### 📦 Project Structure
+```
 ├── dataset/               # Training and evaluation data
 │   ├── sftdatabbox.json   # Main sft training data file
 │   ├── sftdatabox/        # Image directories for main training data
@@ -38,7 +39,7 @@ This project depends on multiple models and tool libraries. It is recommended to
 ├── eval.py                # Evaluation script
 ├── train.py               # Training script
 └── train.sh               # Training shell script
-
+```
 ---
 
 ## 🚀 Inference
