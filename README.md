@@ -25,7 +25,7 @@ This project depends on multiple models and tool libraries. It is recommended to
 * Download data to `./dataset/`
 
 ### 📦 Project Structure
-```
+```bash
 ├── dataset/               # Training and evaluation data
 │   ├── sftdatabbox.json   # Main sft training data file
 │   ├── sftdatabox/        # Image directories for main training data
